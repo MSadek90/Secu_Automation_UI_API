@@ -15,5 +15,6 @@ Each significant technical decision is recorded here. Records are never deleted;
 | [0009](0009-remove-config-class.md) | No central Config class | Superseded by 0010 |
 | [0010](0010-settings-from-environment-only.md) | Settings from environment variables only | Accepted (extended by 0011) |
 | [0011](0011-local-env-file.md) | Local .env file with dotenv-java | Accepted |
+| [0012](0012-branch-workflow.md) | Pull request workflow with a protected main branch | Accepted |
 
 New records use [TEMPLATE.md](TEMPLATE.md).
