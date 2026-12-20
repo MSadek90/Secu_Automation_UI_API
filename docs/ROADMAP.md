@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 0. Setup | Tooling decisions, repository | ADR-0001..0003, this repo | ✅ Done |
 | 1. Design | Framework design from official docs | Framework design + ADRs (build tool, runner, reporting, locators) | ✅ Done |
-| 2. Walking skeleton | One test running end-to-end in CI | Green CI pipeline | ⏳ |
+| 2. Walking skeleton | One test running end-to-end in CI | Green CI pipeline | ✅ Done |
 | 3. Expansion | Smoke → API → Regression | Smoke suite running on every deployment | ⏳ |
 | 4. Performance | k6 scenarios | Capacity report | ⏳ |
 | 5. Full CI/CD | Smoke per deploy, regression nightly, performance pre-release | Release gate | ⏳ |
@@ -52,3 +52,6 @@ Pages are studied when they are about to be applied: framework-design fundamenta
 ## Open Items
 
 - [ ] Compare Demo vs Live `.env` (Pusher app, Firebase project) before any load test
+- [ ] Automatic code review with Claude in GitHub Actions + auto-merge when `tests` and the review gate pass; sensitive paths (`.github/`, `pom.xml`, rules) keep a code-owner review (ADR-0012)
+- [ ] Remove the `QA Project` test projects kept on the demo, then turn cleanup back on (`test-cases/project.md`)
+- [ ] Ask the vendor to disable real SMS and email on the demo, so test clients can be created per test

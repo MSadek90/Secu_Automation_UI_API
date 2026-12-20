@@ -1,0 +1,2 @@
+# Store text files with LF in the repository; each machine checks them out in its own style
+* text=auto
